@@ -24,12 +24,12 @@ import bs58 from "bs58";
 
 const createAndMintTokens = async () => {
   // add your endpoint
-  const umi = createUmi("https://devnet.helius-rpc.com/?api-key=c4637977-2f92-48a8-a7a3-32277d295d5a")
+  const umi = createUmi("")
     .use(mplTokenMetadata())
     .use(mplToolbox())
     .use(irysUploader());
 
-  const secret = "4HwjgwegJiWfW5wLKfhM1e4hgxv4NBJRmM6Bb13Saj6bqSErn5eFowR568WvdfZPQJfStsyqEFMdy8NpnY2Pt4hk"; // add your secret key
+  const secret = ""; // add your secret key
   const secretKey = bs58.decode(secret);
   const walletSecret = Keypair.fromSecretKey(secretKey);
 
